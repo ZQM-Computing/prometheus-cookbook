@@ -67,16 +67,6 @@ prometheus-cookbook/
 - Validate the scrape configuration with the pinned Prometheus `promtool` version and a disposable local Prometheus instance.
 - Verify PromQL results, alert-rule loading, and windows_exporter metrics on a disposable test host before describing any pattern as runtime-tested.
 
-## Contributing
-
-A contributing guide lands with the first pattern pass. Report security issues to <zqmcomputing@gmail.com> — please do not open a public issue for those.
-
-## More from this series
-
-- [grafana-cookbook](https://github.com/ZQM-Computing/grafana-cookbook) — Dashboards, datasources, and alerts for geospatial stacks
-- [mosquitto-cookbook](https://github.com/ZQM-Computing/mosquitto-cookbook) — MQTT broker setup, listeners, and pub/sub patterns
-- [nodered-cookbook](https://github.com/ZQM-Computing/nodered-cookbook) — Flow-based automation for geospatial and IoT triggers
-
 ## Validation
 
 The repository has no GitHub Actions workflow. Its README describes a local layout test, not a Prometheus runtime test. No repository-level evidence currently establishes that `promtool check config`, `/-/healthy`, `/-/ready`, active-target counts, PromQL expressions, or alert rules pass against Prometheus 3.15.1. The fleet's historical Node-1/Node-3 observations are context, not proof that the cookbook examples were executed. Keep all patterns runtime-unvalidated until a disposable instance and target host are tested.
@@ -103,9 +93,19 @@ Prometheus and windows_exporter expose operational details that can reveal host 
 - **Event transport:** [Mosquitto cookbook](https://github.com/ZQM-Computing/mosquitto-cookbook) and [Node-RED cookbook](https://github.com/ZQM-Computing/nodered-cookbook) document separate message/automation layers.
 - **Documentation relationship:** [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks) indexes the series.
 
+### More from this series
+
+- [grafana-cookbook](https://github.com/ZQM-Computing/grafana-cookbook) — Dashboards, datasources, and alerts for geospatial stacks
+- [mosquitto-cookbook](https://github.com/ZQM-Computing/mosquitto-cookbook) — MQTT broker setup, listeners, and pub/sub patterns
+- [nodered-cookbook](https://github.com/ZQM-Computing/nodered-cookbook) — Flow-based automation for geospatial and IoT triggers
+
 ## Maintenance
 
 Maintained independently by ZQM Computing. The documented fleet snapshot records Prometheus 3.15.1 and windows_exporter 0.32.0 on Node-1/Node-3 as of October 2026. Recheck exact versions, listen addresses, and tailnet bindings before use. There is no Actions workflow; preserve design-only status until a disposable runtime test records configuration and query evidence.
+
+## Contributing
+
+A contributing guide lands with the first pattern pass. Report security issues to <zqmcomputing@gmail.com> — please do not open a public issue for those.
 
 ## License
 
