@@ -41,7 +41,7 @@ Platform engineers who collect metrics from Windows hosts and services.
 
 All four patterns are written but remain runtime-unvalidated. Pattern 01 documents a scrape configuration for Prometheus itself and windows_exporter, but its `promtool`, health/ready endpoint, and active-target assertions have not been validated against the target Prometheus 3.15.1 runtime. Review [pattern 01](examples/01-scrape-config/README.md) and its confirmation list first. Do not treat the fleet's historical target observations as a passing test of this repository configuration. No CI workflow or runtime quickstart is configured.
 
-## Patterns
+## Examples / Patterns
 
 | # | Example | Status | What it demonstrates |
 |---|---------|--------|----------------------|
