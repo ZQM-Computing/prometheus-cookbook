@@ -15,7 +15,7 @@ A **Prometheus cookbook** for scrape jobs, PromQL, and alert rules with windows_
 
 ## Repository role and status
 
-**Status:** Active, public — first pattern pass written (design-only, gate 1 target; runtime validation pending).
+**Status:** Active, public — four written design-stage patterns; runtime validation remains pending. This repository has no GitHub Actions workflow; its local layout test checks documented paths and repository files only, not Prometheus or windows_exporter behavior.
 
 **What this repository is:** Prometheus patterns — see the table below.
 
@@ -56,8 +56,8 @@ prometheus-cookbook/
 
 ## Roadmap
 
-- First pattern pass: the first two table rows
-- Second pass: the remaining rows, from fleet-verified setups
+- Validate the scrape configuration with the pinned Prometheus `promtool` version and a disposable local Prometheus instance.
+- Verify PromQL results, alert-rule loading, and windows_exporter metrics on a disposable test host before describing any pattern as runtime-tested.
 
 ## Contributing
 
