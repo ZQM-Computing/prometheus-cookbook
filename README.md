@@ -29,6 +29,10 @@ A **Prometheus cookbook** for scrape jobs, PromQL, and alert rules with windows_
 
 Platform engineers who collect metrics from Windows hosts and services.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 - Prometheus 3.15.1
